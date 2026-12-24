@@ -43,10 +43,10 @@ export const sections = [
     id: 'more-games', title: 'More games', half: true,
     apps: [
       {
-        name: 'Stallr', icon: 'stallr-icon.svg', shot: 'stallr.webp', tint: '#1f5650', flat: true,
+        name: 'Sketche', icon: 'sketche-icon.svg', shot: 'sketche.webp', tint: '#1f5650', flat: true,
         kind: 'Party games · Browser · Adult humour',
         text: 'Three crude drawing and sound games for a Discord call. Make a room, send the link, regret it.',
-        button: ['Play', 'https://stallr.nanotechservices.workers.dev'], links: [],
+        button: ['Play', 'https://sketche.nanotechservices.workers.dev'], links: [],
       },
     ],
   },
