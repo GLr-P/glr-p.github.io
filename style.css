@@ -49,6 +49,12 @@ main section > h2 { margin-bottom: 18px }
 .half .shot img { width: 640px }
 .shot.flat { padding: 0 }
 .half .shot.flat img { width: 100%; height: 100%; object-fit: contain; border-radius: 0; box-shadow: none }
+/* Two games and the business share one row of three. */
+#more-games { width: calc(66.667% - 6.67px) }
+#more-games .grid { grid-template-columns: 1fr 1fr }
+#repairs { width: calc(33.333% - 13.34px) }
+#more-games .shot, #repairs .shot { height: 210px }
+#more-games .shot:not(.flat) img, #repairs .shot img { width: 480px }
 .card:hover .shot:not(.flat) img { transform: translate(-6px, -6px) }
 .head { display: flex; align-items: center; gap: 14px; padding: 18px 20px 0 }
 .head > div { min-width: 0 }
@@ -71,6 +77,8 @@ footer a { color: var(--ink); text-underline-offset: 3px }
 
 @media (max-width: 1000px) {
   .grid { grid-template-columns: 1fr 1fr }
+  #more-games, #repairs { display: block; width: auto; margin-left: 0 }
+  #repairs .shot img { width: 100% }
   .card:nth-child(3) { grid-column: 1 / -1 }
   .card:nth-child(3) .shot img { width: 100% }
   .lists { grid-template-columns: 1fr }
@@ -79,6 +87,8 @@ footer a { color: var(--ink); text-underline-offset: 3px }
   .top, main, footer { width: calc(100% - 32px) }
   .intro { padding: 20px 0 22px }
   .grid { grid-template-columns: 1fr }
+  #more-games .grid { grid-template-columns: 1fr }
+  #repairs .shot img { width: 520px }
   .card:nth-child(3) { grid-column: auto }
   .card:nth-child(3) .shot img { width: 520px }
   nav a:last-child { display: none }

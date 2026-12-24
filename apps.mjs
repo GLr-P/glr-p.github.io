@@ -43,6 +43,13 @@ export const sections = [
     id: 'more-games', title: 'More games', half: true,
     apps: [
       {
+        name: 'Rippr', icon: 'rippr-icon.webp', shot: 'rippr.webp', tint: '#4a2a63',
+        kind: 'Spinning top fights · Browser, PC or iPhone',
+        text: 'Build a spinning top, give it a weapon, and knock the other one out of the bowl. A hard campaign, or 1v1 against a friend.',
+        button: ['Play', 'https://rippr.nanotechservices.workers.dev'],
+        links: [['Source', 'https://github.com/GLr-P/Rippr']],
+      },
+      {
         name: 'Sketche', icon: 'sketche-icon.svg', shot: 'sketche.webp', tint: '#1f5650', flat: true,
         kind: 'Party games · Browser · Adult humour',
         text: 'Three crude drawing and sound games for a Discord call. Make a room, send the link, regret it.',
