@@ -43,6 +43,13 @@ export const sections = [
     id: 'more-games', title: 'More games', half: true,
     apps: [
       {
+        name: 'Feltr', icon: 'feltr-icon.webp', shot: 'feltr.webp', tint: '#2d5a52',
+        kind: 'Pet game · Browser, PC or iPhone',
+        text: 'Adopt felt pets, find eggs on a patchwork map, and raise them into something ridiculous. Decorate their room while you wait.',
+        button: ['Play', 'https://feltr.nanotechservices.workers.dev'],
+        links: [['Source', 'https://github.com/GLr-P/Feltr']],
+      },
+      {
         name: 'Rippr', icon: 'rippr-icon.webp', shot: 'rippr.webp', tint: '#4a2a63',
         kind: 'Spinning top fights · Browser, PC or iPhone',
         text: 'Build a spinning top, give it a weapon, and knock the other one out of the bowl. A hard campaign, or 1v1 against a friend.',
