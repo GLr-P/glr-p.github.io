@@ -50,6 +50,13 @@ export const sections = [
         links: [['Source', 'https://github.com/GLr-P/Feltr']],
       },
       {
+        name: 'Dumb Weapons', icon: 'dumbweapons-icon.webp', shot: 'dumbweapons.webp', tint: '#5a1a1c',
+        kind: 'Party game · Browser, PC or iPhone · Cartoon gore',
+        text: 'Type any weapon and an AI builds it. Then your crash test dummies fight with it while you watch. 2 to 4 players.',
+        button: ['Play', 'https://dumbweapons.nanotechservices.workers.dev'],
+        links: [['Source', 'https://github.com/GLr-P/DumbWeapons']],
+      },
+      {
         name: 'Rippr', icon: 'rippr-icon.webp', shot: 'rippr.webp', tint: '#4a2a63',
         kind: 'Spinning top fights · Browser, PC or iPhone',
         text: 'Build a spinning top, give it a weapon, and knock the other one out of the bowl. A hard campaign, or 1v1 against a friend.',
