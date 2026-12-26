@@ -52,7 +52,7 @@ export const sections = [
       {
         name: 'Dumb Weapons', icon: 'dumbweapons-icon.webp', shot: 'dumbweapons.webp', tint: '#5a1a1c',
         kind: 'Party game · Browser, PC or iPhone · Cartoon gore',
-        text: 'Type any weapon and an AI builds it. Then your crash test dummies fight with it while you watch. 2 to 4 players.',
+        text: 'Type a weapon, armor, pet or spell and an AI builds it. Then your robots fight with it while you watch, with a new twist every round. 2 to 4 players.',
         button: ['Play', 'https://dumbweapons.nanotechservices.workers.dev'],
         links: [['Source', 'https://github.com/GLr-P/DumbWeapons']],
       },
