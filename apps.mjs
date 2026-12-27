@@ -50,6 +50,13 @@ export const sections = [
         links: [['Source', 'https://github.com/GLr-P/Feltr']],
       },
       {
+        name: 'Floor Is Gone', icon: 'floorisgone-icon.webp', shot: 'floorisgone.webp', tint: '#3a2470',
+        kind: 'Party game · Browser, PC or iPhone · Cartoon gore',
+        text: 'Everyone picks one move in secret, then it all happens at once and the floor keeps falling away. Limbs come off, hats get stolen. 2 to 8 players, or alone against bots.',
+        button: ['Play', 'https://floorisgone.nanotechservices.workers.dev'],
+        links: [['Source', 'https://github.com/GLr-P/FloorIsGone']],
+      },
+      {
         name: 'Dumb Weapons', icon: 'dumbweapons-icon.webp', shot: 'dumbweapons.webp', tint: '#5a1a1c',
         kind: 'Party game · Browser, PC or iPhone · Cartoon gore',
         text: 'Type a weapon, armor, pet or spell and an AI builds it. Customize your robot and watch it fight on a shark lake, in a hospital, on a volcano or the moon, with a new twist every round. 2 to 4 players.',
